@@ -1,6 +1,4 @@
 package org.example;
-
-
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Assert;
@@ -22,13 +20,16 @@ public class HomePageTitle {
 
     @Test
     public void verifyHomePageTitle() {
-        // This is my change in remote
+        // Get the actual title of the home page
         String actualHomePageTitle = driver.getTitle();
-        // This is my local change
+        // Expected title of the home page
         String expectedHomePageTitle = "Welcome: Mercury Tours";
-        Assert.assertEquals(actualHomePageTitle, expectedHomePageTitle, "Home Page Title is verified");
         // Validate Page Title
+        Assert.assertEquals(actualHomePageTitle, expectedHomePageTitle, "Home Page Title is verified");
+
     }
+
+
 
     @AfterTest
     public void exit() {
